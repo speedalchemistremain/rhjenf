@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.idea
+.DS_Store
+.serena
+node_modules
+extension/ui/dist
+release-artifacts/
+**/coverage/**
